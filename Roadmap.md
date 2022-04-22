@@ -19,13 +19,20 @@
 ## Unit/Basic
 
 "Build cost"	>	"Build Cost"
+
 "Armor"		>	"Upgrade"
+
 "Upgrade"	>	"Armor"
+
 "Space"		>	""(Heading for Transport space)
+
 "Destroy"	>	"Kill"
 "Traget Acquisition Range"	>	"Targeting Range"
+
 "Sight"		>	"Sight Range"
+
 "Unit size"	>	"Unit Size"
+
 
 ## Unit/Advanced
 
