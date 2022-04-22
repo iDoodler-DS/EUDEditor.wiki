@@ -95,4 +95,4 @@ Language
 	Korean(Transliteration)  
 	Korean(Complete)  
 	User Setting  
-Old Name	New Name	Filter|
+Old Name	New Name	Filter
