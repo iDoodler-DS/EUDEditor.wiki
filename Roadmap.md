@@ -18,51 +18,45 @@
 
 ## Unit/Basic
 
-"Build cost"	>	"Build Cost"
-
-"Armor"		>	"Upgrade"
-
-"Upgrade"	>	"Armor"
-
-"Space"		>	""(Heading for Transport space)
-
-"Destroy"	>	"Kill"
-"Traget Acquisition Range"	>	"Targeting Range"
-
-"Sight"		>	"Sight Range"
-
+"Build cost"	>	"Build Cost"  
+"Armor"		>	"Upgrade"  
+"Upgrade"	>	"Armor"  
+"Space"		>	""(Heading for Transport space)  
+"Destroy"	>	"Kill"  
+"Traget Acquisition Range"	>	"Targeting Range"  
+"Sight"		>	"Sight Range"  
 "Unit size"	>	"Unit Size"
 
 
 ## Unit/Advanced
 
-"Clockalbe"	>	"Cloakable"
+"Clockalbe"	>	"Cloakable"  
 "invincible"	>	"Invincible"
 
 ## Unit/Graphics
 
-"Unit picture Properties"	>	"Unit Graphic Properties"
-"Graphics"	>	""(Flingy?)
+"Unit picture Properties"	>	"Unit Graphic Properties"  
+"Graphics"	>	""(Flingy?)  
 "Constructio"	>	"Construction"
 
 ## Unit/StarEdit
 
-"independent"	>	"Independent"
+"independent"	>	"Independent"  
 "Rank/Subla"	>	""(Prefix for Rank line)
 
 ## Unit/AI Actions
 
-"ignore "Strategic Sucide missions" Ai"	>	"Ignore "Strategic Suicide Mission" AI"(is this only Strategic Suicide Mission?)
+"ignore "Strategic Sucide missions" Ai"	>	"Ignore "Strategic Suicide Mission" AI"(is this only Strategic Suicide Mission?)  
 "Don't become a"Guard""			>	""(Ignore Guard Orders? idk)
 
 # Weapon
 
-"Bonus"		>	""(Damage/Upgrade; Change form "Damage [] + []"?)
+"Bonus"		>	""(Damage/Upgrade; Change form "Damage [] + []"?)  
 "Factor"	>	""(Shots/Attack)
 
 # Upgrade
 
-"Base cost"	>	"Base Cost"
+"Base cost"	>	"Base Cost"  
 "Factor Cost"	>	""(Increase per Upgrade)
 
 # FireGraft
@@ -73,32 +67,32 @@
 
 ## Button Set
 
-"Use default"	>	"Use Default"
-"Available"	>	""(Requirements met)
-"Unavailabl"	>	""(Requirements not met)
+"Use default"	>	"Use Default"  
+"Available"	>	""(Requirements met)  
+"Unavailabl"	>	""(Requirements not met)  
 "Conditio"	>	"Condition"
 
 ## Requirements
 
-"Unit"	>	"Unit Training"
-"Upgrade"	>	"Upgrade Research"
-"Technology Research"	>	"Tech Research"
+"Unit"	>	"Unit Training"  
+"Upgrade"	>	"Upgrade Research"  
+"Technology Research"	>	"Tech Research"  
 "Technology Using"	>	"Tech Using"
 
 # FileManager
 
 ## Form
 
-언어
-	영어
-	한국어(음역)
-	한국어(완역)
-	사용자 설정
-이전 이름		새 이름		필터
-========================================
-Language
-	English
-	Korean(Transliteration)
-	Korean(Complete)
-	User Setting
+언어  
+	영어  
+	한국어(음역)  
+	한국어(완역)  
+	사용자 설정  
+이전 이름		새 이름		필터  
+========================================  
+Language  
+	English  
+	Korean(Transliteration)  
+	Korean(Complete)  
+	User Setting  
 Old Name	New Name	Filter|
