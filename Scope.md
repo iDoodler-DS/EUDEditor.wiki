@@ -1,5 +1,3 @@
-# Scope
-
 ## 0.18.0.0
 - [x] Fix GetValue Button (Deaths/Kills Wrong address)
 - [x] Translate New Command Card Button (Firegraft)
