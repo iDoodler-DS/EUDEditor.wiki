@@ -7,16 +7,17 @@
 - [ ] Add common custom condition/action to the existing list
 - [ ] Fix/Remove outdated functions (Trigger Editor)
 
+# String Changes
 
-# FileSetting
+## FileSetting
 
-## Form
+### Form
 
 "File Adress"	>	"File Address"
 
-# DatEdit
+## DatEdit
 
-## Unit/Basic
+### Unit/Basic
 
 "Build cost"	>	"Build Cost"  
 "Armor"		>	"Upgrade"  
@@ -28,60 +29,60 @@
 "Unit size"	>	"Unit Size"
 
 
-## Unit/Advanced
+### Unit/Advanced
 
 "Clockalbe"	>	"Cloakable"  
 "invincible"	>	"Invincible"
 
-## Unit/Graphics
+### Unit/Graphics
 
 "Unit picture Properties"	>	"Unit Graphic Properties"  
 "Graphics"	>	""(Flingy?)  
 "Constructio"	>	"Construction"
 
-## Unit/StarEdit
+### Unit/StarEdit
 
 "independent"	>	"Independent"  
 "Rank/Subla"	>	""(Prefix for Rank line)
 
-## Unit/AI Actions
+### Unit/AI Actions
 
 "ignore "Strategic Sucide missions" Ai"	>	"Ignore "Strategic Suicide Mission" AI"(is this only Strategic Suicide Mission?)  
 "Don't become a"Guard""			>	""(Ignore Guard Orders? idk)
 
-# Weapon
+## Weapon
 
 "Bonus"		>	""(Damage/Upgrade; Change form "Damage [] + []"?)  
 "Factor"	>	""(Shots/Attack)
 
-# Upgrade
+## Upgrade
 
 "Base cost"	>	"Base Cost"  
 "Factor Cost"	>	""(Increase per Upgrade)
 
-# FireGraft
+## FireGraft
 
-## Form
+### Form
 
 "Unit information"	>	"Unit Information"
 
-## Button Set
+### Button Set
 
 "Use default"	>	"Use Default"  
 "Available"	>	""(Requirements met)  
 "Unavailabl"	>	""(Requirements not met)  
 "Conditio"	>	"Condition"
 
-## Requirements
+### Requirements
 
 "Unit"	>	"Unit Training"  
 "Upgrade"	>	"Upgrade Research"  
 "Technology Research"	>	"Tech Research"  
 "Technology Using"	>	"Tech Using"
 
-# FileManager
+## FileManager
 
-## Form
+### Form
 
 언어  
 	영어  
