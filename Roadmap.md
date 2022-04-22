@@ -1,6 +1,7 @@
 ## Project Goals 
-- Lower barrier to entry for map makers who are trying EUDs for the first time.
+- Lower barrier to entry for map makers who are trying EUDs for the first time
 - Streamline user experience to make intermediate/experienced map makers more productive
+- Add full language support; Allowing users to add any number of new languages
 
 ## Current Scope - v2.5.0
 
@@ -9,7 +10,6 @@
 - [x] Add English Translation (Trigger Editor)
 - [ ] Disable Deprecated Functionality (GRP/BinEditor/TileSet)
 - [ ] Fix DatEdit Time Cost field (Incorrect by 0.8%; Increment by {seconds>frames}; Possibly change to {seconds>milliseconds})
-- [ ] Add framework to allow additional languages
 - [ ] Add common custom condition/action to the existing list
 - [ ] Fix/Remove outdated functions (Trigger Editor)
   
