@@ -1,13 +1,21 @@
 # Scope
 
+## 0.18.0.0
 - [x] Fix GetValue Button (Deaths/Kills Wrong address)
 - [x] Translate New Command Card Button (Firegraft)
 - [x] Add English Translation (Trigger Editor)
 - [x] Bump to version 2.5 (0.18.0.0)
 - [ ] Disable Deprecated Functionality (GRP/BinEditor/TileSet)
 - [ ] Fix DatEdit Time Cost field (Incorrect by 0.8%; Increment by {seconds>frames}; Possibly change to {seconds>milliseconds})
-- [ ] Add common custom condition/action to the existing list
 - [ ] Fix/Remove outdated functions (Trigger Editor)
+
+---
+
+## Later
+
+- [ ] Add dark mode
+- [ ] Add quick jump functionality
+- [ ] Add common custom condition/action to the existing list
 
 # String Changes
 
