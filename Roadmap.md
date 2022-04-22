@@ -1,3 +1,9 @@
+## Project Goals 
+- Lower barrier to entry for map makers who are trying EUDs for the first time.
+- Streamline user experience to make intermediate/experienced map makers more productive
+
+## Current Scope - v2.5.0
+
 - [x] Fix GetValue Button (Deaths/Kills Wrong address)
 - [x] Translate New Command Card Button (Firegraft)
 - [x] Add English Translation (Trigger Editor)
@@ -6,6 +12,8 @@
 - [ ] Add framework to allow additional languages
 - [ ] Add common custom condition/action to the existing list
 - [ ] Fix/Remove outdated functions (Trigger Editor)
+  
+TBD, more entries might be added
 
 # String Changes
 
