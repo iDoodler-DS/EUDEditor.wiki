@@ -6,6 +6,7 @@
 - [ ] Disable Deprecated Functionality (GRP/BinEditor/TileSet)
 - [ ] Fix DatEdit Time Cost field (Incorrect by 0.8%; Increment by {seconds>frames}; Possibly change to {seconds>milliseconds})
 - [ ] Fix/Remove outdated functions (Trigger Editor)
+- [ ] Fix translation for Custom field function button
 
 ---
 
