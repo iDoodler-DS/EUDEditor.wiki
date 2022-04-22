@@ -1,8 +1,3 @@
-## Project Goals 
-- Lower barrier to entry for map makers who are trying EUDs for the first time
-- Streamline user experience to make intermediate/experienced map makers more productive
-- Add full language support; Allowing users to add any number of new languages
-
 ## Current Scope - v2.5.0
 
 - [x] Fix GetValue Button (Deaths/Kills Wrong address)
