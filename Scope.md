@@ -15,7 +15,7 @@
 
 - [ ] Add dark mode
 - [ ] Add quick jump functionality
-- [ ] Add common custom condition/action to the existing list
+- [ ] Add common custom condition/action to the existing list (e.g. new eps functions)
 
 # String Changes
 
