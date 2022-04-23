@@ -17,6 +17,7 @@
 - [ ] Add dark mode
 - [ ] Add quick jump functionality
 - [ ] Add common custom condition/action to the existing list (e.g. new eps functions)
+- [ ] Rename/Restructure Files/Folders to fix types and improve readability
 
 # String Changes
 
