@@ -7,7 +7,7 @@
 - [ ] Fix DatEdit Time Cost field (Incorrect by 0.8%; Increment by {seconds>frames}; Possibly change to {seconds>milliseconds})
 - [ ] Fix/Remove outdated functions (Trigger Editor)
 - [ ] Fix translation for Custom field function button
-- [ ] Resize DatEdit window to 800x600 and adjust layout to fit
+- [x] Resize DatEdit window to 800x600 and adjust layout of Unit, Weapon, Flingy, Sprite, Image, Upgrade, Tech, Order, Sound, Portrait panels to fit
 - [ ] Add recent files to open menu
 
 
