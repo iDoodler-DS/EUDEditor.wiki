@@ -8,6 +8,7 @@
 - [ ] Fix/Remove outdated functions (Trigger Editor)
 - [ ] Fix translation for Custom field function button
 - [ ] Resize DatEdit window to 800x600 and adjust layout to fit
+- [ ] Add recent files to open menu
 
 
 ---
