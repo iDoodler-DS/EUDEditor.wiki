@@ -5,10 +5,10 @@
 - [x] Bump to version 2.5 (0.18.0.0)
 - [x] Disable Deprecated Functionality (GRP/BinEditor/TileSet)
 - [x] Resize DatEdit window to 800x600 and adjust layout of Unit, Weapon, Flingy, Sprite, Image, Upgrade, Tech, Order, Sound, Portrait panels to fit
+- [x] Fix translation for Custom field function button
+- [x] Add recent files to open menu
 - [ ] Fix DatEdit Time Cost field (Incorrect by 0.8%; Increment by {seconds>frames}; Possibly change to {seconds>milliseconds})
 - [ ] Fix/Remove outdated functions (Trigger Editor)
-- [x] Fix translation for Custom field function button
-- [ ] Add recent files to open menu
 
 ---
 
