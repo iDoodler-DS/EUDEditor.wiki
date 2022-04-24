@@ -8,7 +8,9 @@
 - [x] Fix translation for Custom field function button
 - [x] Add recent files to open menu
 - [x] Fix DatEdit Time Cost field (Incorrect by 0.8%; Increment by {seconds>frames}; Possibly change to {seconds>milliseconds})
-- [ ] Fix/Remove outdated functions (Trigger Editor)
+- [x] Fix/Remove outdated functions (Trigger Editor)
+- [ ] Fix SetCountdownTimer Action (Time field fails to change)
+- [ ] Fix Cutoff Strings in the Forms
 
 ---
 
@@ -20,12 +22,3 @@
 - [ ] Rename/Restructure Files/Folders to fix types and improve readability
 
 # String Changes
-
-## Weapon
-
-"Bonus"		>	""(Damage/Upgrade; Change form "Damage [] + []"?)  
-"Factor"	>	""(Shots/Attack)
-
-## Upgrade
-
-"Factor Cost"	>	""(Increase per Upgrade)
