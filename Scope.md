@@ -10,9 +10,9 @@
 - [x] Fix DatEdit Time Cost field (Incorrect by 0.8%; Increment by {seconds>frames}; Possibly change to {seconds>milliseconds})
 - [x] Fix/Remove outdated functions (Trigger Editor)
 - [x] Simplify log output window and highlight error
-- [ ] Fix SetCountdownTimer Action (Time field fails to change)
-- [ ] Fix Cutoff Strings in the Forms
-- [ ] Add common custom condition/action to the existing list (e.g. new eps functions)
+- [x] Fix SetCountdownTimer Action (Time field fails to change)
+- [x] Fix Cutoff Strings in the Forms
+- [x] Add common custom condition/action to the existing list (e.g. new eps functions)
 - [ ] Update icon and some resources
 
 ---
