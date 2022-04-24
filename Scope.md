@@ -12,6 +12,8 @@
 - [x] Simplify log output window and highlight error
 - [ ] Fix SetCountdownTimer Action (Time field fails to change)
 - [ ] Fix Cutoff Strings in the Forms
+- [ ] Add common custom condition/action to the existing list (e.g. new eps functions)
+- [ ] Update icon and some resources
 
 ---
 
@@ -19,7 +21,6 @@
 
 - [ ] Add dark mode
 - [ ] Add quick jump functionality
-- [ ] Add common custom condition/action to the existing list (e.g. new eps functions)
 - [ ] Rename/Restructure Files/Folders to fix types and improve readability
 
 # String Changes
