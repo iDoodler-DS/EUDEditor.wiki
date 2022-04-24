@@ -22,5 +22,6 @@
 - [ ] Add dark mode
 - [ ] Add quick jump functionality
 - [ ] Rename/Restructure Files/Folders to fix types and improve readability
+- [ ] Add additional language support (All form strings translatable; All in 1 folder for ease of access)
 
 # String Changes
