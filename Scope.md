@@ -19,9 +19,22 @@
 
 ## Later
 
-- [ ] Add dark mode
-- [ ] Add quick jump functionality
-- [ ] Rename/Restructure Files/Folders to fix types and improve readability
-- [ ] Add additional language support (All form strings translatable; All in 1 folder for ease of access)
+### Performance, Improvement, and Additions
 
-# String Changes
+- [ ] Optimize TE performance
+- [ ] Add quick jump functionality (TE)
+- [ ] Add Drag-and-Drop for TE advanced view
+- [ ] Add functionality for selecting multiple elements (TE)
+- [ ] Add even more built-in conditions/actions
+- [ ] Rename/Restructure Files/Folders to fix types and improve readability
+- [ ] Add support for adding additional languages (All form strings translatable; All in 1 folder for ease of access)
+
+### User Interface
+
+- [ ] Add UI overhaul and Full screen option
+- [ ] Improve theme customization, Add Dark Mode
+
+### Misc Additions
+
+- [ ] Add a Wiki/Guide 
+- [ ] Add Wiki/Guide link buttons to relevant sections
