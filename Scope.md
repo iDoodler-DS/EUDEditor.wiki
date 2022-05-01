@@ -29,7 +29,8 @@
 - [ ] Add quick jump functionality (TE)
 - [ ] Add Drag-and-Drop for TE advanced view
 - [ ] Add functionality for selecting multiple elements (TE)
-- [ ] Add more built-in conditions/actions
+- [ ] Update and add more built-in conditions/actions
+  - [ ] Remove `AlwaysDisplay` attribute from `DisplayText` and `Transmission`. Handle Savefile compatibility.
   - [ ] PlayWavForAll `setcurpl(getuserplayerid()); PlayWAV("wavpath");`
 - [ ] Rename/Restructure Files/Folders to fix types and improve readability
 - [ ] Add support for adding additional languages (All form strings translatable; All in 1 folder for ease of access)
