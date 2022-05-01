@@ -18,9 +18,13 @@
 ---
 
 ## 0.18.0.1
-- [ ] Improve project loading time and performance of using DatEdit, Firegraft, Trigger Editor
+- [ ] Improve project loading time and performance of using modules:
+  - [ ] DatEdit
+  - [ ] Firegraft
+  - [ ] Trigger Editor
 - [ ] Further improve UI consistency / label layout 
 - [ ] Basic Dark Mode theme
+  - [ ] Fix theme not saving properly
 
 ## Backlog (later)
 
