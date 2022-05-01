@@ -13,15 +13,19 @@
 - [x] Fix SetCountdownTimer Action (Time field fails to change)
 - [x] Fix Cutoff Strings in the Forms
 - [x] Add common custom condition/action to the existing list (e.g. new eps functions)
-- [ ] Update icon and some resources
+- [x] Update icon and some resources
 
 ---
 
-## Later
+## 0.18.0.1
+- [ ] Improve project loading time and performance of using DatEdit, Firegraft, Trigger Editor
+- [ ] Further improve UI consistency / label layout 
+- [ ] Basic Dark Mode theme
+
+## Backlog (later)
 
 ### Performance, Improvement, and Additions
 
-- [ ] Optimize TE performance
 - [ ] Add quick jump functionality (TE)
 - [ ] Add Drag-and-Drop for TE advanced view
 - [ ] Add functionality for selecting multiple elements (TE)
@@ -32,7 +36,6 @@
 ### User Interface
 
 - [ ] Add UI overhaul and Full screen option
-- [ ] Improve theme customization, Add Dark Mode
 
 ### Misc Additions
 
