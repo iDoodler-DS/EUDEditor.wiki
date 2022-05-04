@@ -38,6 +38,7 @@
   - [ ] add `PlayWavForAll` - `setcurpl(getuserplayerid()); PlayWAV("wavpath");`
 - [ ] Rename/Restructure Files/Folders to fix types and improve readability
 - [ ] Add support for adding additional languages (All form strings translatable; All in 1 folder for ease of access)
+- [ ] Fix Text Editor display being offset by 2 lines
 
 ### User Interface
 
