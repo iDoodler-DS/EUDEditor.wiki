@@ -33,15 +33,18 @@
 - [ ] Add quick jump functionality (TE)
 - [ ] Add Drag-and-Drop for TE advanced view
 - [ ] Add functionality for selecting multiple elements (TE)
+- [ ] Add Find and/or Find and Replace
 - [ ] Update and add more built-in conditions/actions
   - [ ] Remove `AlwaysDisplay` attribute from `DisplayText` and `Transmission`. Handle Savefile compatibility.
-  - [ ] add `PlayWavForAll` - `setcurpl(getuserplayerid()); PlayWAV("wavpath");`
+  - [ ] Add `PlayWavForAll` - `setcurpl(getuserplayerid()); PlayWAV("wavpath");`
+  - [ ] Add `CreateUnitAtXY`
 - [ ] Rename/Restructure Files/Folders to fix types and improve readability
 - [ ] Add support for adding additional languages (All form strings translatable; All in 1 folder for ease of access)
-- [ ] Fix Text Editor display being offset by 2 lines
+- [ ] Fix Array Variables not populated in default Variable list
 
 ### User Interface
 
+- [ ] Fix Text Editor display being offset by 2 lines
 - [ ] Add UI overhaul and Full screen option
 
 ### Misc Additions
